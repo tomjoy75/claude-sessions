@@ -1,0 +1,5 @@
+name                 status   directory                                        socket
+alpha                running  /home/user/.config/herdr                         /home/user/.config/herdr/herdr.sock
+stopped              stopped  /home/user/.config/herdr/sessions/stopped        /home/user/.config/herdr/sessions/stopped/herdr.sock
+empty                running  /home/user/.config/herdr/sessions/empty          /home/user/.config/herdr/sessions/empty/herdr.sock
+beta                 running  /home/user/.config/herdr/sessions/beta           /home/user/.config/herdr/sessions/beta/herdr.sock

@@ -1,0 +1,10 @@
+{
+ "pid": 1330,
+ "sessionId": "00000000-0000-4000-8000-000000000006",
+ "cwd": "/home/user/repo/project-7",
+ "procStart": "6330",
+ "status": "shell",
+ "kind": "interactive",
+ "entrypoint": "cli",
+ "version": "2.1.334"
+}

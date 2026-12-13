@@ -1,0 +1,23 @@
+{
+ "id": "cli:pane:process_info",
+ "result": {
+  "process_info": {
+   "foreground_process_group_id": 1380,
+   "foreground_processes": [
+    {
+     "argv": [
+      "/home/user/.nvm/versions/node/v22.22.2/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex",
+      "resume"
+     ],
+     "cmdline": "/home/user/.nvm/versions/node/v22.22.2/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex resume",
+     "cwd": "/home/user/repo/project-8",
+     "name": "codex",
+     "pid": 1380
+    }
+   ],
+   "pane_id": "w5B:p1",
+   "shell_pid": 1370
+  },
+  "type": "pane_process_info"
+ }
+}

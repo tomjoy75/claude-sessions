@@ -1,0 +1,61 @@
+#compdef cs
+# zsh completion for cs. Sessions come from `cs list --json`, which exposes no arguments.
+# open: open sessions (ENV:PANE and UUID prefix); saved: registry; all: both.
+
+_cs_sessions() {  # last argument: open, saved or all (_arguments passes its compadd options first)
+  local -a items
+  items=(${(f)"$(cs list --json 2>/dev/null | python3 -c '
+import json, sys
+d, mode = json.load(sys.stdin), sys.argv[1]
+def esc(s): return (s or "").replace(":", r"\:").replace("\n", " ")[:50]
+if mode in ("open", "all"):
+    for a in d.get("agents") or []:
+        if a.get("agent") == "claude" and a.get("uuid"):
+            print("%s\\:%s:%s" % (a["herdr_session"], esc(a["pane_id"]), esc(a["title"])))
+            print("%s:%s" % (a["uuid"][:8], esc(a["title"])))
+if mode in ("saved", "all"):
+    for o in d.get("offline") or []:
+        print("%s:%s (%s)" % (o["uuid"][:8], esc(o["title"]), o.get("lifecycle")))
+' ${@[-1]})"})
+  _describe -t sessions 'session' items
+}
+
+_cs_envs() {
+  local -a envs
+  envs=(${(f)"$(herdr session list 2>/dev/null | awk 'NR>1 && $2=="running" {print $1}')"})
+  _describe -t envs 'Herdr environment' envs
+}
+
+_cs() {
+  local -a cmds
+  cmds=(
+    'menu:interactive menu'
+    'list:inventory of sessions, their state and their memory'
+    'status:system memory and the share used by Claude sessions'
+    'env:overview per Herdr environment'
+    'pin:protect sessions from being put to sleep'
+    'unpin:remove the protection'
+    'sleep:put idle sessions to sleep (/exit)'
+    'wake:resume sleeping sessions'
+    'forget:remove a registry entry'
+  )
+  _arguments -C '(- *)'{-h,--help}'[help]' '(- *)'{-V,--version}'[version]' \
+    '1: :->cmd' '*:: :->args'
+  case $state in
+    cmd) _describe -t commands 'cs command' cmds ;;
+    args)
+      local env='*--env=[Herdr environment]:environment:_cs_envs'
+      case $words[1] in
+        menu)   _arguments $env '--simple[numbered menu]' ;;
+        list)   _arguments $env '--json[JSON output]' '--sort=[sort]:key:(ram swap total human)' ;;
+        status|env) _arguments '--json[JSON output]' ;;
+        sleep)  _arguments $env '--dry-run[dry run]' '--yes[no question]' '*:session:_cs_sessions open' ;;
+        pin)    _arguments '*:session:_cs_sessions open' ;;
+        wake)   _arguments $env '--dry-run[dry run]' '--yes[no question]' '*:session:_cs_sessions saved' ;;
+        unpin)  _arguments '*:session:_cs_sessions all' ;;
+        forget) _arguments '--yes[no question]' '*:session:_cs_sessions saved' ;;
+      esac ;;
+  esac
+}
+
+_cs "$@"

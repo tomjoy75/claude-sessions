@@ -1,0 +1,132 @@
+{
+ "id": "cli:pane:process_info",
+ "result": {
+  "process_info": {
+   "foreground_process_group_id": 1020,
+   "foreground_processes": [
+    {
+     "argv": [
+      "claude"
+     ],
+     "cmdline": "claude",
+     "cwd": "/home/user/repo/project-1",
+     "name": "claude",
+     "pid": 1020
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1030
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1040
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1050
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1060
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1070
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1080
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1090
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1100
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1110
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1120
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-1",
+     "name": "node",
+     "pid": 1130
+    }
+   ],
+   "pane_id": "w1:p1",
+   "shell_pid": 1010
+  },
+  "type": "pane_process_info"
+ }
+}

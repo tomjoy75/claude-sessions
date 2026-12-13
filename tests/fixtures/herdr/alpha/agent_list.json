@@ -1,0 +1,50 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000001"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-1",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-1",
+    "pane_id": "w1:p1",
+    "revision": 54,
+    "state_change_seq": 17,
+    "tab_id": "w1:t1",
+    "terminal_id": "term_0001",
+    "terminal_title": "\u2733 title-1",
+    "terminal_title_stripped": "title-1",
+    "workspace_id": "w1"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000002"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-2",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-3",
+    "pane_id": "w2:p1",
+    "revision": 48,
+    "state_change_seq": 117,
+    "tab_id": "w2:t1",
+    "terminal_id": "term_0002",
+    "terminal_title": "\u2733 title-2",
+    "terminal_title_stripped": "title-2",
+    "workspace_id": "w2"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

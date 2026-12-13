@@ -1,0 +1,10 @@
+{
+ "pid": 1020,
+ "sessionId": "00000000-0000-4000-8000-000000000001",
+ "cwd": "/home/user/repo/project-1",
+ "procStart": "6020",
+ "status": "idle",
+ "kind": "interactive",
+ "entrypoint": "cli",
+ "version": "2.1.316"
+}

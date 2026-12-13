@@ -1,0 +1,32 @@
+{
+ "id": "cli:pane:process_info",
+ "result": {
+  "process_info": {
+   "foreground_process_group_id": 1400,
+   "foreground_processes": [
+    {
+     "argv": [
+      "claude"
+     ],
+     "cmdline": "claude",
+     "cwd": "/home/user/repo/project-9",
+     "name": "claude",
+     "pid": 1400
+    },
+    {
+     "argv": [
+      "node",
+      "mcp-server.js"
+     ],
+     "cmdline": "node mcp-server.js",
+     "cwd": "/home/user/repo/project-9",
+     "name": "node",
+     "pid": 1410
+    }
+   ],
+   "pane_id": "w5J:p1",
+   "shell_pid": 1390
+  },
+  "type": "pane_process_info"
+ }
+}

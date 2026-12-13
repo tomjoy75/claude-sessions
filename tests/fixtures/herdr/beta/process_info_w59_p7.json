@@ -1,0 +1,29 @@
+{
+ "id": "cli:pane:process_info",
+ "result": {
+  "process_info": {
+   "foreground_process_group_id": 1360,
+   "foreground_processes": [
+    {
+     "argv": [
+      "claude",
+      "-n",
+      "name-3",
+      "--settings",
+      "/home/user/settings.json",
+      "--strict-mcp-config",
+      "--mcp-config",
+      "{\"mcpServers\":{\"example\":{\"command\":\"x\",\"env\":{\"API_TOKEN\":\"FIXTURE_SECRET_TOKEN\"}}}}"
+     ],
+     "cmdline": "claude -n name-3 --settings /home/user/settings.json --strict-mcp-config --mcp-config {\"mcpServers\":{\"example\":{\"command\":\"x\",\"env\":{\"API_TOKEN\":\"FIXTURE_SECRET_TOKEN\"}}}}",
+     "cwd": "/home/user/repo/project-7",
+     "name": "claude",
+     "pid": 1360
+    }
+   ],
+   "pane_id": "w59:p7",
+   "shell_pid": 1350
+  },
+  "type": "pane_process_info"
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000003"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-4",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-4",
+    "pane_id": "w4T:p1",
+    "revision": 246,
+    "state_change_seq": 614,
+    "tab_id": "w4T:t1",
+    "terminal_id": "term_0003",
+    "terminal_title": "\u2733 title-3",
+    "terminal_title_stripped": "title-3",
+    "workspace_id": "w4T"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000004"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-5",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-5",
+    "interactive_ready": true,
+    "name": "name-1",
+    "pane_id": "w4W:p1",
+    "revision": 7,
+    "state_change_seq": 1292,
+    "tab_id": "w4W:t1",
+    "terminal_id": "term_0004",
+    "terminal_title": "\u2733 title-4",
+    "terminal_title_stripped": "title-4",
+    "workspace_id": "w4W"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000005"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-6",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-6",
+    "pane_id": "w53:p1",
+    "revision": 30,
+    "state_change_seq": 659,
+    "tab_id": "w53:t1",
+    "terminal_id": "term_0005",
+    "terminal_title": "\u2733 title-2",
+    "terminal_title_stripped": "title-2",
+    "workspace_id": "w53"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000006"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-7",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-7",
+    "pane_id": "w59:p1",
+    "revision": 2049,
+    "state_change_seq": 1284,
+    "tab_id": "w59:t1",
+    "terminal_id": "term_0006",
+    "terminal_title": "\u2733 title-5",
+    "terminal_title_stripped": "title-5",
+    "workspace_id": "w59"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000007"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/user/repo/project-7",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-7",
+    "pane_id": "w59:p7",
+    "revision": 4711,
+    "state_change_seq": 1188,
+    "tab_id": "w59:t4",
+    "terminal_id": "term_0007",
+    "terminal_title": "\u2733 title-6",
+    "terminal_title_stripped": "title-6",
+    "workspace_id": "w59"
+   },
+   {
+    "agent": "codex",
+    "agent_status": "done",
+    "cwd": "/home/user/repo/project-8",
+    "focused": false,
+    "foreground_cwd": "/home/user/repo/project-8",
+    "pane_id": "w5B:p1",
+    "revision": 473,
+    "state_change_seq": 1216,
+    "tab_id": "w5B:t1",
+    "terminal_id": "term_0008",
+    "terminal_title": "title-7",
+    "terminal_title_stripped": "title-7",
+    "workspace_id": "w5B"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "00000000-0000-4000-8000-000000000008"
+    },
+    "agent_status": "working",
+    "cwd": "/home/user/repo/project-9",
+    "focused": true,
+    "foreground_cwd": "/home/user/repo/project-9",
+    "pane_id": "w5J:p1",
+    "revision": 330,
+    "state_change_seq": 1298,
+    "tab_id": "w5J:t1",
+    "terminal_id": "term_0009",
+    "terminal_title": "\u25d1 title-8",
+    "terminal_title_stripped": "title-8",
+    "workspace_id": "w5J"
+   }
+  ],
+  "type": "agent_list"
+ }
+}
